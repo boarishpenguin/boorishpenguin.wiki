@@ -13,9 +13,11 @@
    - **Search API Manager and enable Google+ API**
 
 
-3. Create server/config/apikeys.js:
+3. Create API Keys file 
+  
+    - Create apikeys.js in server/config
 
-    - Copy & Paste file below into the apikeys.js file (Insert your clientID & client secret)
+    - Copy & Paste code below into the apikeys.js file (Insert your clientID & client secret)
 
             module.exports = {
                 
