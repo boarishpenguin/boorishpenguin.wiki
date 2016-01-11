@@ -50,7 +50,6 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 5. Paste this in your console 
 
         CREATE DATABASE townhall;
-
         USE townhall;
 
 6. If you want sample data input server/db/sampledata.sql 
