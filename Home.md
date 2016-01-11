@@ -66,9 +66,9 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
   | Tables  |
   |---------|
-  | Users   |  * In users table if user is a student isTeacher = 0. If they are a teacher it equals 1. 
+  | Users   |
   | Posts   |
   | Tags    |
   | Courses |
 
-  
+    * In users table if user is a student isTeacher = 0. If they are a teacher it equals 1. 
