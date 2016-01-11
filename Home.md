@@ -8,7 +8,7 @@
 
    - Go to [https://console.developers.google.com/project](https://console.developers.google.com/project)
 
-   - Create New Project
+   - Create a new project
     
    - Search API Manager and enable Google+ API
 
