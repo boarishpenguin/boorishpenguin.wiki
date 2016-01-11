@@ -65,6 +65,7 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 **How The Database Works**
 
 All tables:
+
    | Tables  |
    |---------|
    | Users   |
