@@ -1,6 +1,6 @@
-***Welcome to the boorishpenguin wiki!***
+**Welcome to the boorishpenguin wiki!**
 
-***Google Oauth:***
+**Google Oauth:**
 
 1) Create google dev account
 2) Create project
