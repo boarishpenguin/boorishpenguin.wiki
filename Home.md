@@ -13,7 +13,7 @@
    - Search API Manager and enable Google+ API
 
 
-3 Create server/config/apikeys.js:
+3. Create server/config/apikeys.js:
 
     Copy & Paste this into the apikeys.js file 
     
