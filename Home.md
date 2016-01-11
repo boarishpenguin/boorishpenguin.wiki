@@ -6,11 +6,11 @@
 
 2) Create project 
 
-    - Go to [https://console.developers.google.com/project](https://console.developers.google.com/project)
+   - Go to [https://console.developers.google.com/project](https://console.developers.google.com/project)
 
-    - Create New Project
+   - Create New Project
     
-    - Search API Manager and enable Google+ API
+   - Search API Manager and enable Google+ API
 
 
 3) Create server/config/apikeys.js:
