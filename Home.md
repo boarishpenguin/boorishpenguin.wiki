@@ -59,12 +59,12 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
       
        `Select * from [table_name]`
 
-       | Tables  |
-       |---------|
-       | Users   |
-       | Posts   |
-       | Tags    |
-       | Courses |
+     | Tables  |
+     |---------|
+     | Users   |
+     | Posts   |
+     | Tags    |
+     | Courses |
 
    8. Run mysql.server start
 
