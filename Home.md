@@ -1,6 +1,7 @@
 **Welcome to the boorishpenguin wiki!**
 
-**Google Oauth:**
+*Setup:* 
+**Google OAuth:**
 
 1. Create google dev account
 
@@ -33,7 +34,7 @@
 
     - Each team member has to add this file on their computer
 
-**Database**
+**Database:**
 
 1. Install mysql
 
@@ -42,3 +43,7 @@
 3. In index.js change "mypw" in line 5 to your sql password
 
    (Will make merging much easier if every team member has the same sql password)
+
+4. Run mysql.server start
+
+
