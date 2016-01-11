@@ -11,7 +11,6 @@
 `module.exports = {
 
   googleOauth: {
-
     clientID: [INSERT CLIENT ID],
 
     clientSecret: [INSERT CLIENT SECRET]
