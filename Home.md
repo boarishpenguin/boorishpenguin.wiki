@@ -30,3 +30,15 @@
               }
 
             }
+
+    - Each team member has to add this file on their computer
+
+**Database**
+
+1. Install mysql
+
+2. Set a mysql password if you don't already have one
+
+3. In index.js change "mypw" in line 5 to your sql password
+
+   (Will make merging much easier if every team member has the same sql password)
