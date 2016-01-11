@@ -47,7 +47,10 @@ Follow the steps in Google OAuth Setup and Database Setup to run
 
 4. Run mysql -u root -p & type in your mysql password
 
-5. Paste this in your console `CREATE DATABASE townhall; USE townhall;`
+5. Paste this in your console 
+
+   `CREATE DATABASE townhall;
+    USE townhall;`
 
 6. If you want sample data input server/db/sampledata.sql 
 
