@@ -52,7 +52,7 @@ Follow the steps in Google OAuth Setup and Database Setup to run
 6. Input sample data into your console: 
 
 `
-insert into courses values (default, '--- Math ---'), (default, 'Algebra'), (default, 'Precalculus'), (default, 'Statistics'), (default, 'Calculus'), (default, '--- Language Arts ---'), (default, 'English'), (default, 'American Literature'), (default, 'Honors English'), (default, '--- Science ---'), (default, 'Biology'), (default, 'Chemistry'), (default, 'Earth Science'), (default, 'Physics'), (default, '--- History ---'), (default, 'American History'), (default, 'Western Civ.'), (default, 'World History'), (default, '--- Civics ---'), (default, 'Economics'), (default, 'Geography'), (default, 'Government'), (default, '--- General ---');
+        insert into courses values (default, '--- Math ---'), (default, 'Algebra'), (default, 'Precalculus'), (default, 'Statistics'), (default, 'Calculus'), (default, '--- Language Arts ---'), (default, 'English'), (default, 'American Literature'), (default, 'Honors English'), (default, '--- Science ---'), (default, 'Biology'), (default, 'Chemistry'), (default, 'Earth Science'), (default, 'Physics'), (default, '--- History ---'), (default, 'American History'), (default, 'Western Civ.'), (default, 'World History'), (default, '--- Civics ---'), (default, 'Economics'), (default, 'Geography'), (default, 'Government'), (default, '--- General ---');
 
 insert into tags values (default, 'Lesson'),
 (default, 'Homework'),
