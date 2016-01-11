@@ -2,7 +2,7 @@
 
 **Google Oauth:**
 
-+ Create google dev account
+1 Create google dev account
 
 2 Create project 
 
