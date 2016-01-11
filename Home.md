@@ -10,7 +10,7 @@
 
    - Create a new project
     
-   - Search API Manager and enable Google+ API
+   - **Search API Manager and enable Google+ API**
 
 
 3. Create server/config/apikeys.js:
