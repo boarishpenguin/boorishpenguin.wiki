@@ -15,7 +15,7 @@
 
 3. Create server/config/apikeys.js:
 
-    Copy & Paste this into the apikeys.js file *( INSERT YOUR CLIENT ID & CLIENT SECRET )*
+    Copy & Paste this into the apikeys.js file *(INSERT YOUR CLIENT ID & CLIENT SECRET)*
 
     module.exports = {
 
