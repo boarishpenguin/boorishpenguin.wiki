@@ -55,9 +55,16 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
    6. If you want sample data input server/db/sampledata.sql 
 
-   7. If you want to see the mysql tables in the console 
+   7. If you want to see the mysql tables in the console type
       
-       
+       `Select * from [table_name]`
+
+| Tables  |
+|---------|
+| Users   |
+| Posts   |
+| Tags    |
+| Courses |
 
    8. Run mysql.server start
 
