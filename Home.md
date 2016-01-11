@@ -4,7 +4,9 @@
 
 1) Create google dev account
 
-2) Create project
+2) Create project 
+    - Go to [https://console.developers.google.com/project](https://console.developers.google.com/project)
+    - Create New Project
 
 3) Create server/config/apikeys.js:
 
