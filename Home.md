@@ -1,6 +1,7 @@
 **Welcome to the boorishpenguin wiki!**
 
-*Setup:* 
+**Setup:**
+
 **Google OAuth:**
 
 1. Create google dev account
