@@ -73,7 +73,8 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
 Note:
  
- Users Table
+ - Users Table
 
-  - If a user is a student `isTeacher = 0`. If they are a teacher `isTeacher = 1`. 
-  - isTeacher and points default to 0
+   - If a user is a student `isTeacher = 0`. If they are a teacher `isTeacher = 1`. 
+
+   - isTeacher and points default to 0
