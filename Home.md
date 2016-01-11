@@ -37,7 +37,7 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
 **Database:**
 
-    **Setup:**
+   **Setup:**
  
    1. Install mysql
 
