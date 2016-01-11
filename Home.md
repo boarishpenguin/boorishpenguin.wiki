@@ -8,8 +8,8 @@
 
 3) Create server/config/apikeys.js
 
-`Apikeys should look like this:
-module.exports = {
+Apikeys should look like this:
+`module.exports = {
   googleOauth: {
     clientID: [INSERT CLIENT ID],
     clientSecret: [INSERT CLIENT SECRET]
