@@ -1,6 +1,6 @@
 **Welcome to the boorishpenguin wiki!**
 
-Follow the steps in Google OAuth Setup and Database Setup to run 
+Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
 **Google OAuth Setup:**
 
@@ -50,6 +50,7 @@ Follow the steps in Google OAuth Setup and Database Setup to run
 5. Paste this in your console 
 
    `CREATE DATABASE townhall;
+
     USE townhall;`
 
 6. If you want sample data input server/db/sampledata.sql 
