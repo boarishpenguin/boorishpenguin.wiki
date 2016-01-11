@@ -5,11 +5,19 @@
 1) Create google dev account
 
 2) Create project 
+
     - Go to [https://console.developers.google.com/project](https://console.developers.google.com/project)
+
     - Create New Project
+    
+    - Search API Manager and enable Google+ API
+
 
 3) Create server/config/apikeys.js:
 
+    Copy & Paste this into the apikeys.js file 
+    
+    **INSERT YOUR CLIENT ID & CLIENT SECRET **
 
     module.exports = {
 
