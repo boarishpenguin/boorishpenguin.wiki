@@ -66,14 +66,14 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
 All tables:
 
-   | Tables  |
-   |---------|
-   | Users   |
-   | Posts   |
-   | Tags    |
-   | Courses |
+| Tables  |
+|---------|
+| Users   |
+| Posts   |
+| Tags    |
+| Courses |
 
-Users Table Setup: 
+Users Table Ex: 
 
 | id | username                       | name               | name_last  | name_first | isTeacher | points | email                          | picture                                                                                            |
 |----|--------------------------------|--------------------|------------|------------|-----------|--------|--------------------------------|----------------------------------------------------------------------------------------------------|
