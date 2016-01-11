@@ -35,9 +35,7 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
     - Each team member has to add this file on their computer
 
-**Database:**
-
-   **Setup:**
+**Database Setup:**
  
    1. Install mysql
 
@@ -58,4 +56,5 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
    7. Run mysql.server start
 
- **How It Works**
+
+ **How The Database Works**
