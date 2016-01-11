@@ -60,15 +60,15 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
 **How The Database Works**
 
-   If you want to see the mysql tables in the console type
+  If you want to see the mysql tables in the console type
       
        `Select * from [table_name]`
 
-  | Tables  |
-  |---------|
-  | Users   |
-  | Posts   |
-  | Tags    |
-  | Courses |
+ | Tables  |
+ |---------|
+ | Users   |
+ | Posts   |
+ | Tags    |
+ | Courses |
 
-    * In users table if user is a student isTeacher = 0. If they are a teacher it equals 1. 
+  * In users table if user is a student isTeacher = 0. If they are a teacher it equals 1. 
