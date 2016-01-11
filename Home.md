@@ -35,6 +35,7 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
     - Each team member has to add this file on their computer
 
+
 **Database Setup:**
  
    1. Install mysql
@@ -54,7 +55,19 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
    6. If you want sample data input server/db/sampledata.sql 
 
-   7. Run mysql.server start
+   7. If you want to see the mysql tables in the console 
+      
+       
+
+   8. Run mysql.server start
 
 
- **How The Database Works**
+**How The Database Works**
+
+Users Table Setup: 
+
+| id | username                       | name               | name_last  | name_first | isTeacher | points | email                          | picture                                                                                            |
+|----|--------------------------------|--------------------|------------|------------|-----------|--------|--------------------------------|----------------------------------------------------------------------------------------------------|
+| 1  | bdorsey@sunriseacademy.edu     | Zachary Dorsey     | Dorsey     | Zachary    | 0         | 0      | bdorsey@sunriseacademy.edu     | https://lh3.googleusercontent.com/-RiC-Ioz0Fhs/AAAAAAAAAAI/AAAAAAAAAIA/36cxHgJGL6M/photo.jpg?sz=50 |
+| 2  | mzuckerberg@sunriseacademy.edu | Matthew Zuckerberg | Zuckerberg | Matthew    | 0         | 0      | mzuckerberg@sunriseacademy.edu | https://lh3.googleusercontent.com/-RiC-Ioz0Fhs/AAAAAAAAAAI/AAAAAAAAAIA/36cxHgJGL6M/photo.jpg?sz=50 |
+|    |                                |                    |            |            |           |        |                                |                                                                                                    |
