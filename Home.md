@@ -16,9 +16,9 @@
 3. Create server/config/apikeys.js:
 
     - Copy & Paste file below into the apikeys.js file (Insert your clientID & client secret)
-        module.exports = {
-        googleOauth: {
-
+            module.exports = {
+            googleOauth: {
+            
             clientID: [INSERT CLIENT ID],
 
             clientSecret: [INSERT CLIENT SECRET]
