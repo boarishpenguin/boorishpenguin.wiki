@@ -17,14 +17,14 @@
 
     - Copy & Paste file below into the apikeys.js file ** (Insert your clientID & client secret)**
 
-    module.exports = {
+      module.exports = {
 
-      googleOauth: {
+        googleOauth: {
 
-        clientID: [INSERT CLIENT ID],
+          clientID: [INSERT CLIENT ID],
 
-        clientSecret: [INSERT CLIENT SECRET]
+          clientSecret: [INSERT CLIENT SECRET]
 
-      }
+        }
 
-     }
+       }
