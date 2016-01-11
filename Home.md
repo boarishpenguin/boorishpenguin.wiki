@@ -73,9 +73,18 @@ All tables:
 | Tags    |
 | Courses |
 
+Tags Table: 
+
+| id | name          |
+|----|---------------|
+| 1  | Lesson        |
+| 2  | Homework      |
+| 3  | Quizzes/Tests |
+| 4  | General       |
+
 Users Table Ex: 
 
-| id | username                       | name               | name_last  | name_first | isTeacher | points | email                          | picture                                                                                            |
+| id | username                       | name               | name_last  | name_first | isTeacher(student & default = 0; teacher = 1) | points (default = 0) | email                          | picture                                                                                            |
 |----|--------------------------------|--------------------|------------|------------|-----------|--------|--------------------------------|----------------------------------------------------------------------------------------------------|
 | 1  | bdorsey@sunriseacademy.edu     | Zachary Dorsey     | Dorsey     | Zachary    | 0         | 0      | bdorsey@sunriseacademy.edu     | https://lh3.googleusercontent.com/-RiC-Ioz0Fhs/AAAAAAAAAAI/AAAAAAAAAIA/36cxHgJGL6M/photo.jpg?sz=50 |
 | 2  | mzuckerberg@sunriseacademy.edu | Matthew Zuckerberg | Zuckerberg | Matthew    | 0         | 0      | mzuckerberg@sunriseacademy.edu | https://lh3.googleusercontent.com/-RiC-Ioz0Fhs/AAAAAAAAAAI/AAAAAAAAAIA/36cxHgJGL6M/photo.jpg?sz=50 |
