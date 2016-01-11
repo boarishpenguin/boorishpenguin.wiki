@@ -35,24 +35,27 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
     - Each team member has to add this file on their computer
 
-**Database Setup:**
+**Database:**
 
-1. Install mysql
+  **Setup:**
+ 
+  1. Install mysql
 
-2. Set a mysql password if you don't already have one
+  2. Set a mysql password if you don't already have one
 
-3. In index.js change "mypw" in line 5 to your sql password
+  3. In index.js change "mypw" in line 5 to your sql password
 
    (Will make merging much easier if every team member has the same sql password)
 
-4. Run mysql -u root -p & type in your mysql password
+  4. Run mysql -u root -p & type in your mysql password
 
-5. Paste this in your console 
+  5. Paste this in your console 
 
         CREATE DATABASE townhall;
         USE townhall;
 
-6. If you want sample data input server/db/sampledata.sql 
+  6. If you want sample data input server/db/sampledata.sql 
 
-7. Run mysql.server start
+  7. Run mysql.server start
 
+ **How It Works**
