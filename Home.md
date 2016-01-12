@@ -77,7 +77,19 @@ Note:
 
    - If a user is a student `isTeacher = 0`. If they are a teacher `isTeacher = 1`. 
 
-   - isTeacher and points default to 0
+   - isTeacher and points default to 0.
+
+ - Posts Table
+
+   - isAnswered indicates that the user feels that the question has received a useful response.
+
+   - isAnswered is intended to apply only to question-type posts; however, adventurous client developers could theoretically use this datum to point to an answer-type post that answers the "answered question".
+
+   - isGood indicates that the post is worth highlighting. It is toggle-able only by teacher-level users.
+
+   - isClosed indicates that responses can no longer be made to question-type posts. It is toggle-able only by teacher-level users.
+
+   - points and responses are cache columns.
 
 **TownHall Server API**
 
