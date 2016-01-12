@@ -99,3 +99,8 @@ Note:
 | /auth/google            | GET       | empty        | Loads Google's sign-in page, then upon successful sign-in re-directs to /auth/google/callback           |
 | /auth/google/callback   | GET       | empty        | Re-directs user to main page                                                                            |
 | /user                   | GET       | empty        | Returns JSON of user's Google data to client                                                            |
+
+**Known Bugs:**
+
+- If no longer signed in does not always redirect to the sign in page. But if you try to add a question the fields will be blank (No logout)
+
