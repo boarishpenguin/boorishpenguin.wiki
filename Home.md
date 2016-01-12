@@ -1,4 +1,4 @@
-**Welcome to the boorishpenguin wiki!**
+**Welcome to the Townhall Wiki!**
 
 Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
