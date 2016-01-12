@@ -81,18 +81,21 @@ Note:
 
 ** TownHall API **
 
-|      URL       | HTTP Verb | Request Body |                         Result                          |
-|:--------------:|:---------:|:------------:|:-------------------------------------------------------:|
-| /api/users     |    GET    |    empty     |                                Return JSON of all users |
-| /api/users     |    GET    |    empty     |                                Return JSON of all users |
-| /api/users     |    GET    |    empty     |                                Return JSON of all users |
-| /api/users     |    GET    |    empty     |                                Return JSON of all users |
-| /api/users     |    GET    |    empty     |                                Return JSON of all users |
-| /api/users     |    GET    |    empty     |                                Return JSON of all users |
-| /api/users     |    GET    |    empty     |                                Return JSON of all users |
-| /api/users     |    GET    |    empty     |                                Return JSON of all users |
-| /api/users     |    GET    |    empty     |                                Return JSON of all users |
-| /api/users     |    POST   |     JSON     |            Create new user* and return JSON of new user |
-| /api/users/:id |    GET    |    empty     |           Return JSON of single user with matching `id` |
-| /api/users/:id |    PUT    |     JSON     | Update user** with matching `id` and return JSON of user|
-| /api/users/:id |   DELETE  |    empty     |  Delete user with matching `id` and return JSON of user |
+| URL                     | HTTP Verb | Request Body | Result                                                                                                  |
+|-------------------------|-----------|--------------|---------------------------------------------------------------------------------------------------------|
+| /townhall/questions     | GET       | empty        | Returns JSON of all question-type-posts                                                                 |
+| /townhall/questions     | POST      | JSON         | Creates question-type post and returns JSON of post                                                     |
+| /townhall/questions/:id | GET       | empty        | Returns JSON of post with matching ID and all answer-type posts with the matching QuestionID            |
+| /townhall/questions/:id | POST      | JSON         | If user is authorized, modifies question-type post with matching ID and returns JSON with modified post |
+| /townhall/questions/:id | DELETE    | empty        | If user is authorized, deletes question-type post with matching ID.                                     |
+| /townhall/answers       | POST      | JSON         | Creates answer-type post and returns JSON of post                                                       |
+| /townhall/answers/:id   | POST      | JSON         | If user is authorized, modifies answer-type post with matching ID and returns JSON with modified post   |
+| /townhall/answers/:id   | DELETE    | empty        | If user is authorized, deletes answer-type post with matching ID.                                       |
+| /townhall/signup        | POST      | JSON         | Creates user and returns JSON of user.                                                                  |
+| /townhall/courses       | GET       | empty        | Returns JSON of all courses.                                                                            |
+| /townhall/tags          | GET       | empty        | Returns JSON of all tags.                                                                               |
+| /townhall/users         | GET       | empty        | Returns JSON of all users.                                                                              |
+| /townhall/users:id      | GET       | empty        | Returns JSON of user with matching ID.                                                                  |
+| /auth/google            | GET       | empty        | Loads Google's sign-in page, then upon successful sign-in re-directs to /auth/google/callback           |
+| /auth/google/callback   | GET       | empty        | Re-directs user to main page                                                                            |
+| /user                   | GET       | empty        | Returns JSON of user's Google data to client                                                            |
