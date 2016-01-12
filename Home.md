@@ -1,6 +1,6 @@
-# Welcome to the Townhall Wiki!
+# Welcome to the TownHall Wiki!
 
-## Follow the steps in Google OAuth Setup and Database Setup to run Townhall
+## Follow the steps in Google OAuth Setup and Database Setup to run TownHall
 
 ### Google OAuth Setup:
 
