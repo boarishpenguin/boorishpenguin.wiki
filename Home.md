@@ -79,7 +79,7 @@ Note:
 
    - isTeacher and points default to 0
 
-** TownHall API **
+**TownHall Server API**
 
 | URL                     | HTTP Verb | Request Body | Result                                                                                                  |
 |-------------------------|-----------|--------------|---------------------------------------------------------------------------------------------------------|
