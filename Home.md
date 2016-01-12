@@ -62,7 +62,7 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
   If you want to see the mysql tables in the console type
       
-       `Select * from [table_name]`
+       Select * from [table_name]
 
 | Tables  |
 |---------|
