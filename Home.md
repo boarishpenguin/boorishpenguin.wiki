@@ -78,3 +78,21 @@ Note:
    - If a user is a student `isTeacher = 0`. If they are a teacher `isTeacher = 1`. 
 
    - isTeacher and points default to 0
+
+** TownHall API **
+
+|      URL       | HTTP Verb | Request Body |                         Result                          |
+|:--------------:|:---------:|:------------:|:-------------------------------------------------------:|
+| /api/users     |    GET    |    empty     |                                Return JSON of all users |
+| /api/users     |    GET    |    empty     |                                Return JSON of all users |
+| /api/users     |    GET    |    empty     |                                Return JSON of all users |
+| /api/users     |    GET    |    empty     |                                Return JSON of all users |
+| /api/users     |    GET    |    empty     |                                Return JSON of all users |
+| /api/users     |    GET    |    empty     |                                Return JSON of all users |
+| /api/users     |    GET    |    empty     |                                Return JSON of all users |
+| /api/users     |    GET    |    empty     |                                Return JSON of all users |
+| /api/users     |    GET    |    empty     |                                Return JSON of all users |
+| /api/users     |    POST   |     JSON     |            Create new user* and return JSON of new user |
+| /api/users/:id |    GET    |    empty     |           Return JSON of single user with matching `id` |
+| /api/users/:id |    PUT    |     JSON     | Update user** with matching `id` and return JSON of user|
+| /api/users/:id |   DELETE  |    empty     |  Delete user with matching `id` and return JSON of user |
