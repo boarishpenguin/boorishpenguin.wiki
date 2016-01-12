@@ -8,25 +8,18 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
 2. Create project 
 
-   - Go to [https://console.developers.google.com/project](https://console.developers.google.com/project)
+   1. Go to [https://console.developers.google.com/project](https://console.developers.google.com/project)
 
-   - Create a new project
+   2. Create a new project
     
-   - **Search API Manager and enable Google+ API**
-
-   - Adding correct google urls:
-     
-      - Click the upper left navigation menu button
-      
-      - Go to API Manager and then select Credentials
-
-      - Select your project
+   3. **Search API Manager and enable Google+ API**
   
-        - Add the home page url of your project to the Authorized JavaScript origins
-        
-        - Add the callback url in your server.js file to the Authorized redirect URIs. 
-          (Make sure you make it http rather than https for localhost)   
-  
+   4. Select Credentials and select your project 
+
+   5. Add the home page url of your project to the Authorized JavaScript origins
+
+   6. Add the callback url value from your server.js (line 40) to the Authorized redirect URIs. 
+      (The callback should be your home page url + "/auth/google/callback")
 
 3. Create API Keys file 
   
