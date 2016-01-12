@@ -122,7 +122,7 @@ Note:
     - `txt`: post text
     - `coursename`: name of the course (must exist in the Courses table)
     - `tagname`: name of the tag (must exist in the Tags table)
-    - `uid`: the primary key of the post author's record. (An alternate search method would involve providing the author's username and altering the method to run a `find(where: {username: AUTHOR'S USERNAME} )`
+    - `uid`: the primary key of the post author's record. (An alternate search method would involve providing the author's username and altering the method to run a `find(where: {username: AUTHOR'S_USERNAME} )`
 
    2. Expected properties:
     - `mod`: takes one of four strings:
@@ -134,7 +134,7 @@ Note:
    3. Expected properties:
     - `txt`: post text
     - `qid`: the primary key of the question-type post that the answer is a response to
-    - `uid`: the primary key of the answer-type post author's record. (An alternate search method would involve providing the author's username and altering the method to run a `find(where: {username: AUTHOR'S USERNAME} )`
+    - `uid`: the primary key of the answer-type post author's record. (An alternate search method would involve providing the author's username and altering the method to run a `find(where: {username: AUTHOR'S_USERNAME} )`
 
 
    4. Expected properties:
