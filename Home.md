@@ -19,7 +19,7 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
    5. Add the home page url of your project to the Authorized JavaScript origins
 
    6. Add the callback url value from your server.js (line 40) to the Authorized redirect URIs. 
-      (The callback should be your home page url + "/auth/google/callback")
+      (The callback url should be your home page url + "/auth/google/callback")
 
 3. Create API Keys file 
   
