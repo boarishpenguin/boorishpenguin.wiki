@@ -1,8 +1,8 @@
-**Welcome to the Townhall Wiki!**
+# Welcome to the Townhall Wiki!
 
-Follow the steps in Google OAuth Setup and Database Setup to run Townhall
+## Follow the steps in Google OAuth Setup and Database Setup to run Townhall
 
-**Google OAuth Setup:**
+### Google OAuth Setup:
 
 1. Create google dev account
 
@@ -42,7 +42,7 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
     - Each team member has to add this file on their computer
 
 
-**Database Setup:**
+### Database Setup:
  
    1. Install mysql
 
@@ -64,7 +64,7 @@ Follow the steps in Google OAuth Setup and Database Setup to run Townhall
    7. Run mysql.server start
 
 
-**How The Database Works:**
+## How The Database Works:
 
   If you want to see the mysql tables in the console type
       
@@ -97,28 +97,55 @@ Note:
 
    - points and responses are cache columns.
 
-**TownHall Server API**
+## TownHall Server API and Routes
 
 | URL                     | HTTP Verb | Request Body | Result                                                                                                  |
 |-------------------------|-----------|--------------|---------------------------------------------------------------------------------------------------------|
-| /townhall/questions     | GET       | empty        | Returns JSON of all question-type-posts                                                                 |
-| /townhall/questions     | POST      | JSON         | Creates question-type post and returns JSON of post                                                     |
-| /townhall/questions/:id | GET       | empty        | Returns JSON of post with matching ID and all answer-type posts with the matching QuestionID            |
-| /townhall/questions/:id | POST      | JSON         | If user is authorized, modifies question-type post with matching ID and returns JSON with modified post |
-| /townhall/questions/:id | DELETE    | empty        | If user is authorized, deletes question-type post with matching ID.                                     |
-| /townhall/answers       | POST      | JSON         | Creates answer-type post and returns JSON of post                                                       |
-| /townhall/answers/:id   | POST      | JSON         | If user is authorized, modifies answer-type post with matching ID and returns JSON with modified post   |
-| /townhall/answers/:id   | DELETE    | empty        | If user is authorized, deletes answer-type post with matching ID.                                       |
-| /townhall/signup        | POST      | JSON         | Creates user and returns JSON of user.                                                                  |
-| /townhall/courses       | GET       | empty        | Returns JSON of all courses.                                                                            |
-| /townhall/tags          | GET       | empty        | Returns JSON of all tags.                                                                               |
-| /townhall/users         | GET       | empty        | Returns JSON of all users.                                                                              |
-| /townhall/users:id      | GET       | empty        | Returns JSON of user with matching ID.                                                                  |
-| /auth/google            | GET       | empty        | Loads Google's sign-in page, then upon successful sign-in re-directs to /auth/google/callback           |
-| /auth/google/callback   | GET       | empty        | Re-directs user to main page                                                                            |
-| /user                   | GET       | empty        | Returns JSON of user's Google data to client                                                            |
+| /townhall/questions     | `GET`       | empty        | Returns JSON of all question-type-posts                                                                 |
+| /townhall/questions     | `POST`      | JSON<sup>1</sup>       | Creates question-type post and returns JSON of post                                                     |
+| /townhall/questions/:id | `GET`       | empty        | Returns JSON of post with matching ID and all answer-type posts with the matching QuestionID            |
+| /townhall/questions/:id | `POST`      | JSON<sup>2</sup>       | If user is authorized, modifies question-type post with matching ID and returns JSON with modified post |
+| /townhall/questions/:id | `DELETE`    | empty        | If user is authorized, deletes question-type post with matching ID.                                     |
+| /townhall/answers       | `POST`      | JSON<sup>3</sup>       | Creates answer-type post and returns JSON of post                                                       |
+| /townhall/answers/:id   | `POST`      | JSON<sup>4</sup>       | If user is authorized, modifies answer-type post with matching ID and returns JSON with modified post   |
+| /townhall/answers/:id   | `DELETE`    | empty        | If user is authorized, deletes answer-type post with matching ID.                                       |
+| /townhall/courses       | `GET`       | empty        | Returns JSON of all courses.                                                                            |
+| /townhall/tags          | `GET`       | empty        | Returns JSON of all tags.                                                                               |
+| /townhall/users         | `GET`       | empty        | Returns JSON of all users.                                                                              |
+| /townhall/users:id      | `GET`       | empty        | Returns JSON of user with matching ID.                                                                  |
+| /auth/google            | `GET`       | empty        | Loads Google's sign-in page, then upon successful sign-in re-directs to /auth/google/callback           |
+| /auth/google/callback   | `GET`       | empty        | Re-directs user to main page                                                                            |
+| /user                   | `GET`       | empty        | Returns JSON of user's Google data to client                                                            |
 
-**Known Bugs:**
+   1. Expected properties:
+    - `titl`: post title
+    - `txt`: post text
+    - `coursename`: name of the course (must exist in the Courses table)
+    - `tagname`: name of the tag (must exist in the Tags table)
+    - `uid`: the primary key of the post author's record. (An alternate search method would involve providing the author's username and altering the method to run a `find(where: {username: {author's username}} )`
+
+   2. Expected properties:
+    - `mod`: takes one of four strings:
+     1. `like`: toggles a point on both the post and post author.
+     2. `good`: toggles isGood state on the post and a point on the post author. Must be teacher-level user.
+     3. `answered`: toggles isAnswered state on the post and a point on the post author. Must be teacher-level user or post author.
+     4. `closed`: toggles isClosed state on the post. Must be teacher-level user
+
+   3. Expected properties:
+    - `txt`: post text
+    - `qid`: the primary key of the question-type post that the answer is a response to
+    - `uid`: the primary key of the answer-type post author's record. (An alternate search method would involve providing the author's username and altering the method to run a `find(where: {username: {author's username}} )`
+
+
+   4. Expected properties:
+    - `mod`: takes one of two strings:
+     1. `like`: toggles a point on both the post and post author.
+     2. `good`: toggles isGood state on the post and a point on the post author. Must be teacher-level user.
+
+## Known Bugs and Issues:
 
 - If no longer signed in does not always redirect to the sign in page. But if you try to add a question the fields will be blank (No logout)
 
+- For security reasons, elevating users to teacher-level currently must be done at the database level.
+
+- For consistency and content filtering reasons, users currently may not submit/add custom course or tag names.
